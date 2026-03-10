@@ -1,0 +1,29 @@
+Untuk menggunakan file template ini:
+
+1. Buka di Microsoft Excel atau Google Sheets
+2. Isi data nasabah dengan kolom berikut:
+
+Kolom A: nama
+Kolom B: nomor (nomor WhatsApp, format 62xxxxxxxxxx atau 0xxxxxxxxxx)
+Kolom C: tagihan (nominal tanpa separator, contoh: 500000)
+Kolom D: status (aktif, non-aktif, atau suspend)
+Kolom E: catatan (opsional)
+
+Contoh data:
+nama                nomor               tagihan   status    catatan
+Budi Santoso       62812345678900      500000    aktif     Klient baru
+Siti Nurhaliza     62823456789001      1000000   aktif     Urgent
+Ahmad Wijaya       62834567890012      750000    non-aktif Cuti
+Eka Putri          62845678901234      250000    aktif     Payment plan
+Roni Setiawan      62856789012345      3000000   suspend   Under review
+
+3. Simpan file sebagai .xlsx (Excel format)
+4. Upload melalui aplikasi di menu "Upload Nasabah"
+5. Sistem akan validasi dan import data ke database
+
+CATATAN PENTING:
+- Nomor WhatsApp harus unik (tidak boleh duplikat)
+- Status hanya boleh: aktif, non-aktif, atau suspend
+- Tagihan harus berupa angka
+- Nama tidak boleh kosong
+- Format nomor: gunakan 62 (kode Indonesia) atau 0 di depan
